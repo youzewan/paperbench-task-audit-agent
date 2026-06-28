@@ -1,0 +1,20 @@
+﻿{
+  "criteria": [
+    {
+      "task_id": "task_1",
+      "criterion": "model.py implements the core model."
+    },
+    {
+      "task_id": "task_2",
+      "criterion": "metrics.json includes accuracy and loss fields for result comparison."
+    },
+    {
+      "task_id": "task_3",
+      "criterion": "REPORT.md explains the reproduced result behavior and compares it with the expected paper behavior."
+    },
+    {
+      "task_id": "task_4",
+      "criterion": "predictions.json contains final prediction outputs."
+    }
+  ]
+}

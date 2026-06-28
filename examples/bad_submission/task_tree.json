@@ -1,0 +1,11 @@
+﻿{
+  "id": "root",
+  "description": "Reproduce the paper's main method.",
+  "sub_tasks": [
+    {
+      "id": "task_1",
+      "description": "Implement the model in /workspace/submission/code/model.py.",
+      "sub_tasks": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿paper_title: Demo Fixed Paper
+venue: ICLR 2025
+author_repo_url: https://github.com/author/original-repo
+pinned_commit_sha: 1234567890abcdef1234567890abcdef12345678
+categories:
+  - Code Development
+  - Code Execution
+  - Result Analysis
+internal_tree_key: demo_fixed_paper
+cuda_version: "12.1"

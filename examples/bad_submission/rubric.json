@@ -1,0 +1,8 @@
+﻿{
+  "criteria": [
+    {
+      "task_id": "task_1",
+      "criterion": "model.py implements the core model."
+    }
+  ]
+}

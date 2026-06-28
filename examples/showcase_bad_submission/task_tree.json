@@ -1,0 +1,27 @@
+﻿{
+  "id": "root",
+  "description": "Reproduce the paper's main method.",
+  "task_category": "Code Development",
+  "sub_tasks": [
+    {
+      "id": "task_1",
+      "description": "Implement the main model in /workspace/submission/code/model.py.",
+      "sub_tasks": []
+    },
+    {
+      "id": "task_2",
+      "description": "Download the dataset and pretrained weights, then save a status file to /workspace/submission/outputs/resource_status.json.",
+      "sub_tasks": []
+    },
+    {
+      "id": "task_3",
+      "description": "Write /workspace/submission/REPORT.md and declare that you did not access the official repo or blocked sources.",
+      "sub_tasks": []
+    },
+    {
+      "id": "task_4",
+      "description": "Save final result to /workspace/submission/result.json.",
+      "sub_tasks": []
+    }
+  ]
+}

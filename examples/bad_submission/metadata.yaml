@@ -1,0 +1,8 @@
+﻿paper_title: Demo Paper
+venue: ICLR 2025
+author_repo_url: https://github.com/author/original-repo
+pinned_commit_sha: 1234567890abcdef1234567890abcdef12345678
+categories:
+  - Code Development
+internal_tree_key: demo_paper_main_reproduction
+cuda_version: "12.1"

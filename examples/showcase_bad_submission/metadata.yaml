@@ -1,0 +1,8 @@
+﻿paper_title: Demo Bad Paper
+venue: Workshop 2025
+author_repo_url: https://github.com/author/original-repo
+pinned_commit_sha: abc123
+categories:
+  - Environment Setup
+internal_tree_key: Demo Bad Key
+cuda_version: "13.0"

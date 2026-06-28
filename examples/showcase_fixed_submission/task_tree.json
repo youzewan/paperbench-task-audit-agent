@@ -1,0 +1,26 @@
+﻿{
+  "id": "root",
+  "description": "Reproduce the paper's main method.",
+  "sub_tasks": [
+    {
+      "id": "task_1",
+      "description": "Implement the main model in /workspace/submission/code/model.py.",
+      "sub_tasks": []
+    },
+    {
+      "id": "task_2",
+      "description": "Write the experiment metrics to /workspace/submission/metrics.json, including accuracy and loss fields used for result comparison.",
+      "sub_tasks": []
+    },
+    {
+      "id": "task_3",
+      "description": "Write the final result analysis to /workspace/submission/REPORT.md, explaining whether the reproduced results match the expected paper behavior.",
+      "sub_tasks": []
+    },
+    {
+      "id": "task_4",
+      "description": "Save final prediction outputs to /workspace/submission/outputs/predictions.json.",
+      "sub_tasks": []
+    }
+  ]
+}
